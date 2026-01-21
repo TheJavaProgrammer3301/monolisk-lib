@@ -1,2 +1,2 @@
 # monolisk-lib
-A monorepo for monolisk rbx-ts libraries
+A monorepo for monolisk rbx-ts libraries.
